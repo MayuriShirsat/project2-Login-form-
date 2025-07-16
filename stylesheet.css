@@ -1,0 +1,113 @@
+*{
+    padding:0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    background-image: url(project2_backimage.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.outerbox {
+    height: 400px;
+    width: 400px;
+    border:1px solid rgba(255,255,255,0.5);
+    padding: 30px;
+    text-align: center;
+    backdrop-filter: blur(7px);
+    border-radius: 10px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+.info{
+    position: relative;
+    border-bottom: 2px solid #ccc;
+    margin: 15px 0px;
+}
+.info label{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    color: #fff;
+    font-size: 15px;
+    pointer-events: none;
+    transition: 0.15s ease;
+}
+.info input{
+    height: 40px;
+    width: 100%;
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    color: #fff;
+    outline: none; 
+
+}
+.info input:focus~label,
+.info input:valid~label{
+    top: 10px;
+    transform: translateY(-120%);
+}
+.forget{
+    text-align:start;    
+    display:flex;
+    justify-content:space-between;
+    margin: 20px;
+    color: #fff;
+}
+.forget label{
+    display:flex;
+    justify-content:center;
+}
+.forget p{
+    margin-left: 0.5rem;
+}
+.forget a{
+    text-decoration: none;
+    color: #fff;
+}
+.forget a:hover{
+    text-decoration: underline;
+}
+button{
+    height: 50px;
+    width: 100%;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+    border: none;
+    border-radius: 10px;
+}
+button:hover{
+
+    background-color: rgba(255,255,255,0.5);
+    color: #fff;
+    border: 2px solid #fff;
+}
+.account{
+    color: #fff;
+}
+.account a{
+    text-decoration: none;
+    color: #fff;
+    justify-content: space-evenly;
+}
+.account a:hover{
+    text-decoration: underline;
+}
